@@ -4,9 +4,9 @@
 
 \[2] **<u>蔺庆海</u>**, 何兆成, 谢俊, 武智刚, 黄玮\*. (2023). 基于 AVI 数据与深度强化学习的城市快速路匝道协调控制方法._中国公路学报_. [[链接]](https://doi.org/10.19721/j.cnki.1001-7372.2023.10.018). (EI, 卓越期刊, **中文顶刊**)
 
-\[3] **<u>Qinghai Lin</u>**, Jinyong Chen, Guilong Li, Zhaocheng He\*. (2022). A Predictive Coordinated Ramp Metering Method with Dynamic Spatial–Temporal Graph Convolution_. [[链接]](https://doi.org/10.1049/itr2.12198). (SCI, JCR Q3)
+\[3] **<u>Qinghai Lin</u>**, Jinyong Chen, Guilong Li, Zhaocheng He\*. (2022). Signal Timing Parameters Inference Method at Intersections Using License Plate Recognition Data. [[链接]](https://doi.org/10.1049/itr2.12198). (SCI, JCR Q3)
 
-\[4] **<u>Qinghai Lin</u>**, Guilong Li, Mengmeng Zhang, Jianchang Huang, Chunting Nie\*, Zhaocheng He. (2026). Signal Timing Parameters Inference Method at Intersections Using License Plate Recognition Data. _Systems_. [[链接]]([https://doi.org/10.1049/itr2.12198](https://www.mdpi.com/2079-8954/14/10/1230)). (SCI, JCR Q1)
+\[4] **<u>Qinghai Lin</u>**, Guilong Li, Mengmeng Zhang, Jianchang Huang, Chunting Nie\*, Zhaocheng He. (2026).A Predictive Coordinated Ramp Metering Method with Dynamic Spatial–Temporal Graph Convolution. _Systems_. [[链接]](https://www.mdpi.com/2079-8954/14/10/1230). (SSCI, JCR Q1)
 
 \[5] Jianchang Huang, Hongliang Liu, Xin Wang\*, **<u>Qinghai Lin\*</u>**, Guohua Song, Pengfei Fan, Lei Yu. (2026). Real-World Autonomous Driving: Exploring Energy Dynamics in Gradually Evolving Traffic Flows. _IEEE Transactions on Intelligent Transportation Systems_. [[链接]](https://ieeexplore.ieee.org/document/11397282). (通讯作者, SCI, JCR Q1, **TOP 期刊**)
 
